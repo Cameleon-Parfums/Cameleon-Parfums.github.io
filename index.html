@@ -36,8 +36,8 @@
 .hero-perfumes .hero-copy{max-width:850px}
 .hero-perfumes .hero-copy h1{font-size:clamp(54px,6vw,82px);margin:15px 0}
 .hero-perfumes .hero-copy p{max-width:620px;margin:0 auto}
-.hero-perfumes .showcase3d{width:min(1120px,100%);height:470px;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,1fr);gap:22px 34px;padding:8px 18px}
-.hero-perfumes .perfume-tile{height:220px;gap:10px}
+.hero-perfumes .showcase3d{width:min(1440px,100%);height:300px;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:1fr;gap:14px;padding:8px 10px;overflow:visible}
+.hero-perfumes .perfume-tile{height:270px;gap:10px}
 .hero-perfumes .bottle3d{width:108px;height:158px;border-radius:15px 15px 20px 20px;transform:rotateY(-16deg);box-shadow:inset 8px 0 12px #fff4,inset -12px 0 16px #0009,18px 24px 30px #000b}
 .hero-perfumes .bottle3d:before{top:-26px;left:34px;width:38px;height:27px}
 .hero-perfumes .bottle3d:after{inset:13px 10px}
@@ -56,8 +56,8 @@
 @media(max-width:700px){
  .hero-perfumes{min-height:unset;padding:48px 4vw 55px;gap:20px}
  .hero-perfumes .hero-copy h1{font-size:54px}
- .hero-perfumes .showcase3d{height:420px;gap:12px 5px;padding:0 2px}
- .hero-perfumes .perfume-tile{height:198px;gap:7px}
+ .hero-perfumes .showcase3d{width:100%;height:235px;grid-template-columns:repeat(6,minmax(112px,1fr));grid-template-rows:1fr;gap:8px;padding:0 4px;overflow-x:auto;overflow-y:visible}
+ .hero-perfumes .perfume-tile{height:220px;gap:7px}
  .hero-perfumes .bottle3d,.hero-perfumes .perfume-tile.homme .bottle3d{width:76px;height:125px}
  .hero-perfumes .bottle3d:before{left:24px;width:28px;height:22px;top:-21px}
  .hero-perfumes .perfume-tile.homme .bottle3d:before{left:24px}
@@ -66,7 +66,7 @@
  .hero-perfumes .perfume-tile>small{font-size:8px}
 }
 @media(max-width:380px){
- .hero-perfumes .showcase3d{height:390px}
+ .hero-perfumes .showcase3d{height:220px;grid-template-columns:repeat(6,minmax(105px,1fr))}
  .hero-perfumes .bottle3d,.hero-perfumes .perfume-tile.homme .bottle3d{width:66px;height:112px}
  .hero-perfumes .perfume-tile>span{font-size:10px}
 }
