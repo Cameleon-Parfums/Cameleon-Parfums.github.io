@@ -70,18 +70,26 @@
  .hero-perfumes .bottle3d,.hero-perfumes .perfume-tile.homme .bottle3d{width:66px;height:112px}
  .hero-perfumes .perfume-tile>span{font-size:10px}
 }
+
+/* Authentic product bottle photos in the hero */
+.hero-perfumes .real-bottle{height:168px;width:100%;display:flex;align-items:center;justify-content:center;position:relative;z-index:1;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 18px 18px #0009)}
+.hero-perfumes .real-bottle img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:screen;transition:transform .45s,filter .45s}
+.hero-perfumes .perfume-tile:hover .real-bottle{transform:translateY(-7px) rotateY(-12deg) rotateX(5deg) scale(1.12)}
+.hero-perfumes .perfume-tile:hover .real-bottle img{filter:drop-shadow(0 0 14px #d6b16b66)}
+@media(max-width:700px){.hero-perfumes .real-bottle{height:130px}.hero-perfumes .real-bottle img{max-width:100%}}
+
 </style></head>
 <body>
 <div class="top">L'art du parfum • Une signature, une émotion</div>
 <header class="nav"><a class="brand" href="#">CAMELEON<small>PARFUMS</small></a><nav class="links"><a href="#collections">Collections</a><a href="#offre">Offres</a><a href="#maison">La maison</a></nav><div class="navright"><button class="navbtn" onclick="openCart()">PANIER (<span id="count">0</span>)</button></div></header>
 <main>
 <section class="hero hero-perfumes"><div class="hero-copy"><div class="eyebrow">Maison de parfumerie</div><h1>L'élégance<br>a son <em>empreinte.</em></h1><p>Découvrez les fragrances iconiques qui révèlent votre personnalité.</p><a class="cta" href="#collections">Explorer la collection ↗</a></div><div class="showcase3d" aria-label="Six parfums iconiques en présentation 3D">
-<div class="perfume-tile femme"><div class="bottle3d bottle-bianco"><i></i><b>BIANCO<br>LATTE</b></div><span>BIANCO LATTE</span><small>FEMME</small></div>
-<div class="perfume-tile homme"><div class="bottle3d bottle-sauvage"><i></i><b>SAUVAGE</b></div><span>SAUVAGE</span><small>HOMME</small></div>
-<div class="perfume-tile homme"><div class="bottle3d bottle-dior"><i></i><b>DIOR<br>HOMME<br>INTENSE</b></div><span>DIOR HOMME INTENSE</span><small>HOMME</small></div>
-<div class="perfume-tile femme"><div class="bottle3d bottle-kayali"><i></i><b>KAYALI</b></div><span>KAYALI</span><small>FEMME</small></div>
-<div class="perfume-tile femme"><div class="bottle3d bottle-libre"><i></i><b>LIBRE</b></div><span>LIBRE</span><small>FEMME</small></div>
-<div class="perfume-tile homme"><div class="bottle3d bottle-scandal"><i></i><b>SCANDAL</b></div><span>SCANDAL</span><small>HOMME</small></div>
+<div class="perfume-tile femme"><div class="real-bottle"><img src="https://cdn.shopify.com/s/files/1/0876/2130/4657/files/25_b24b50d1-fd99-4838-a839-8ab324540993.png" alt="Bianco Latte Giardini di Toscana"></div><span>BIANCO LATTE</span><small>FEMME</small></div>
+<div class="perfume-tile homme"><div class="real-bottle"><img src="https://www.sephora.com.mx/on/demandware.static/-/Sites-masterCatalog_Sephora/es_MX/dwdefc1b76/images/hi-res/eau-de-toilette-dior-dior-sauvage-eau-de-toilette-100ml3348901250146A.jpg" alt="Dior Sauvage"></div><span>SAUVAGE</span><small>HOMME</small></div>
+<div class="perfume-tile homme"><div class="real-bottle"><img src="https://www.sephora.fr/dw/image/v2/BCVW_PRD/on/demandware.static/-/Sites-masterCatalog_Sephora/default/dwa6fba59d/images/hi-res/PID_principal/PID_principal_3/P53514_principal.jpg?q=75" alt="Dior Homme Intense"></div><span>DIOR HOMME INTENSE</span><small>HOMME</small></div>
+<div class="perfume-tile femme"><div class="real-bottle"><img src="https://static.thcdn.com/productimg/original/13318182-1424896464369982.jpg" alt="Kayali Vanilla 28"></div><span>KAYALI</span><small>FEMME</small></div>
+<div class="perfume-tile femme"><div class="real-bottle"><img src="https://d1kvfoyrif6wzg.cloudfront.net/assets/images/655/60238/none_d779ff23c65722c370005d37dd9fc31d_d779ff2.JPEG" alt="Yves Saint Laurent Libre"></div><span>LIBRE</span><small>FEMME</small></div>
+<div class="perfume-tile homme"><div class="real-bottle"><img src="https://resim.parfum.gen.tr/mod_gallery/mod_parfum/original/7fiVLRLFZFHdJL1.jpg" alt="Jean Paul Gaultier Scandal Pour Homme"></div><span>SCANDAL</span><small>HOMME</small></div>
 </div></section>
 <section class="section" id="collections"><div class="sectionhead"><div class="eyebrow">La collection</div><h2>Trouvez votre signature.</h2><p>Nos parfums disponibles à l'unité en flacon de 30 ml.</p></div><div class="toolbar" id="filters"><button class="filter active" data-cat="Tous">Tous</button><button class="filter" data-cat="Femme">Femme</button><button class="filter" data-cat="Homme">Homme</button><button class="filter" data-cat="Niche">Niche</button><input class="search" id="search" placeholder="Rechercher un parfum…"></div><div class="grid" id="products"></div></section>
 <section class="offer" id="offre"><div><div class="eyebrow">Offre Caméléon</div><h2>Composez votre coffret</h2><p>Choisissez 5 parfums de la collection et créez votre coffret personnalisé.</p><button class="cta" onclick="openBundle()">Composer mon coffret ↗</button></div><div class="pricebig">200 DH <small style="font:10px Manrope;color:#b6a58a;display:block;text-align:center">5 × 30 ML</small></div></section>
