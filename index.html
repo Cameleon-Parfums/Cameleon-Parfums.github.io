@@ -30,18 +30,58 @@
 @media(max-width:700px){.showcase3d{height:340px;gap:5px;padding:0}.perfume-tile{height:155px}.bottle3d{height:88px;width:55px}.perfume-tile.homme .bottle3d{height:91px;width:60px}.bottle3d:before{left:17px}.perfume-tile>span{font-size:11px}.perfume-tile>small{font-size:7px}}
 @media(max-width:380px){.showcase3d{height:310px}.perfume-tile>span{font-size:9px}}
 
+
+/* Hero: six grands flacons en vedette */
+.hero-perfumes{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;min-height:850px;padding:65px 6vw 75px;text-align:center;background:radial-gradient(ellipse at 50% 68%,#59401f55,transparent 48%),linear-gradient(120deg,#090909,#15120e 65%,#090909)}
+.hero-perfumes .hero-copy{max-width:850px}
+.hero-perfumes .hero-copy h1{font-size:clamp(54px,6vw,82px);margin:15px 0}
+.hero-perfumes .hero-copy p{max-width:620px;margin:0 auto}
+.hero-perfumes .showcase3d{width:min(1120px,100%);height:470px;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,1fr);gap:22px 34px;padding:8px 18px}
+.hero-perfumes .perfume-tile{height:220px;gap:10px}
+.hero-perfumes .bottle3d{width:108px;height:158px;border-radius:15px 15px 20px 20px;transform:rotateY(-16deg);box-shadow:inset 8px 0 12px #fff4,inset -12px 0 16px #0009,18px 24px 30px #000b}
+.hero-perfumes .bottle3d:before{top:-26px;left:34px;width:38px;height:27px}
+.hero-perfumes .bottle3d:after{inset:13px 10px}
+.hero-perfumes .bottle3d i{height:112px;width:15px}
+.hero-perfumes .bottle3d b{font-size:13px;line-height:1.35;letter-spacing:.06em}
+.hero-perfumes .perfume-tile.homme .bottle3d{width:112px;height:160px}
+.hero-perfumes .perfume-tile.homme .bottle3d:before{left:36px}
+.hero-perfumes .perfume-tile>span{font-size:19px;letter-spacing:.1em}
+.hero-perfumes .perfume-tile>small{font-size:10px}
+.hero-perfumes .bottle-bianco{background:linear-gradient(100deg,#5a4535,#ead8b7 27%,#fff1d5 48%,#b79a78 72%,#55402e)!important;border-color:#e7d3b0!important}
+.hero-perfumes .bottle-sauvage{background:linear-gradient(100deg,#07131d,#163d57 30%,#8ca6b2 49%,#15334a 70%,#06111a)!important}
+.hero-perfumes .bottle-dior{background:linear-gradient(100deg,#171016,#4b293d 30%,#a78b98 49%,#422338 70%,#130d13)!important}
+.hero-perfumes .bottle-kayali{background:linear-gradient(100deg,#6d3d42,#e5a6a0 28%,#ffe0d2 48%,#bd7779 72%,#63363e)!important}
+.hero-perfumes .bottle-libre{background:linear-gradient(100deg,#4d3020,#c99c52 28%,#f4d58e 48%,#a87936 72%,#392315)!important}
+.hero-perfumes .bottle-scandal{background:linear-gradient(100deg,#492014,#b75a25 28%,#f4c17d 48%,#a74620 72%,#3c160f)!important}
+@media(max-width:700px){
+ .hero-perfumes{min-height:unset;padding:48px 4vw 55px;gap:20px}
+ .hero-perfumes .hero-copy h1{font-size:54px}
+ .hero-perfumes .showcase3d{height:420px;gap:12px 5px;padding:0 2px}
+ .hero-perfumes .perfume-tile{height:198px;gap:7px}
+ .hero-perfumes .bottle3d,.hero-perfumes .perfume-tile.homme .bottle3d{width:76px;height:125px}
+ .hero-perfumes .bottle3d:before{left:24px;width:28px;height:22px;top:-21px}
+ .hero-perfumes .perfume-tile.homme .bottle3d:before{left:24px}
+ .hero-perfumes .bottle3d b{font-size:10px}
+ .hero-perfumes .perfume-tile>span{font-size:12px;letter-spacing:.04em}
+ .hero-perfumes .perfume-tile>small{font-size:8px}
+}
+@media(max-width:380px){
+ .hero-perfumes .showcase3d{height:390px}
+ .hero-perfumes .bottle3d,.hero-perfumes .perfume-tile.homme .bottle3d{width:66px;height:112px}
+ .hero-perfumes .perfume-tile>span{font-size:10px}
+}
 </style></head>
 <body>
 <div class="top">L'art du parfum • Une signature, une émotion</div>
 <header class="nav"><a class="brand" href="#">CAMELEON<small>PARFUMS</small></a><nav class="links"><a href="#collections">Collections</a><a href="#offre">Offres</a><a href="#maison">La maison</a></nav><div class="navright"><button class="navbtn" onclick="openCart()">PANIER (<span id="count">0</span>)</button></div></header>
 <main>
-<section class="hero"><div><div class="eyebrow">Maison de parfumerie</div><h1>L'élégance<br>a son <em>empreinte.</em></h1><p>Découvrez notre collection de parfums 30 ml : des fragrances inspirantes, des sillages singuliers et une signature qui vous ressemble.</p><a class="cta" href="#collections">Explorer la collection ↗</a></div><div class="showcase3d" aria-label="Six parfums en présentation 3D">
-<div class="perfume-tile femme"><div class="bottle3d"><i></i><b>CP</b></div><span>KAYALI 81</span><small>FEMME</small></div>
-<div class="perfume-tile homme"><div class="bottle3d"><i></i><b>SAUVAGE</b></div><span>SAUVAGE</span><small>HOMME</small></div>
-<div class="perfume-tile femme"><div class="bottle3d"><i></i><b>LIBRE</b></div><span>LIBRE</span><small>FEMME</small></div>
-<div class="perfume-tile homme"><div class="bottle3d"><i></i><b>BLEU</b></div><span>BLEU DE CHANEL</span><small>HOMME</small></div>
-<div class="perfume-tile femme"><div class="bottle3d"><i></i><b>J'ADORE</b></div><span>J'ADORE</span><small>FEMME</small></div>
-<div class="perfume-tile homme"><div class="bottle3d"><i></i><b>LE BEAU</b></div><span>LE BEAU</span><small>HOMME</small></div>
+<section class="hero hero-perfumes"><div class="hero-copy"><div class="eyebrow">Maison de parfumerie</div><h1>L'élégance<br>a son <em>empreinte.</em></h1><p>Découvrez les fragrances iconiques qui révèlent votre personnalité.</p><a class="cta" href="#collections">Explorer la collection ↗</a></div><div class="showcase3d" aria-label="Six parfums iconiques en présentation 3D">
+<div class="perfume-tile femme"><div class="bottle3d bottle-bianco"><i></i><b>BIANCO<br>LATTE</b></div><span>BIANCO LATTE</span><small>FEMME</small></div>
+<div class="perfume-tile homme"><div class="bottle3d bottle-sauvage"><i></i><b>SAUVAGE</b></div><span>SAUVAGE</span><small>HOMME</small></div>
+<div class="perfume-tile homme"><div class="bottle3d bottle-dior"><i></i><b>DIOR<br>HOMME<br>INTENSE</b></div><span>DIOR HOMME INTENSE</span><small>HOMME</small></div>
+<div class="perfume-tile femme"><div class="bottle3d bottle-kayali"><i></i><b>KAYALI</b></div><span>KAYALI</span><small>FEMME</small></div>
+<div class="perfume-tile femme"><div class="bottle3d bottle-libre"><i></i><b>LIBRE</b></div><span>LIBRE</span><small>FEMME</small></div>
+<div class="perfume-tile homme"><div class="bottle3d bottle-scandal"><i></i><b>SCANDAL</b></div><span>SCANDAL</span><small>HOMME</small></div>
 </div></section>
 <section class="section" id="collections"><div class="sectionhead"><div class="eyebrow">La collection</div><h2>Trouvez votre signature.</h2><p>Nos parfums disponibles à l'unité en flacon de 30 ml.</p></div><div class="toolbar" id="filters"><button class="filter active" data-cat="Tous">Tous</button><button class="filter" data-cat="Femme">Femme</button><button class="filter" data-cat="Homme">Homme</button><button class="filter" data-cat="Niche">Niche</button><input class="search" id="search" placeholder="Rechercher un parfum…"></div><div class="grid" id="products"></div></section>
 <section class="offer" id="offre"><div><div class="eyebrow">Offre Caméléon</div><h2>Composez votre coffret</h2><p>Choisissez 5 parfums de la collection et créez votre coffret personnalisé.</p><button class="cta" onclick="openBundle()">Composer mon coffret ↗</button></div><div class="pricebig">200 DH <small style="font:10px Manrope;color:#b6a58a;display:block;text-align:center">5 × 30 ML</small></div></section>
